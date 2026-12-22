@@ -1,0 +1,189 @@
+SENIOR SOFTWARE ENGINEER LEARNING ROADMAP
+========================================
+
+PHASE 1: COMPUTER SCIENCE FOUNDATIONS
+-------------------------------------
+
+Mathematics
+1. Basic Mathematics
+2. Prealgebra
+3. Elementary Algebra
+4. Discrete Mathematics and Its Applications - Kenneth Rosen
+
+Programming Fundamentals
+5. C++ How to Program - Paul Deitel & Harvey Deitel
+
+Data Structures & Algorithms
+6. Data Structures and Algorithm Analysis
+7. Introduction to Algorithms (CLRS) - 4th Edition
+
+Computer Architecture
+8. Computer Systems: A Programmer's Perspective - 3rd Edition
+
+Operating Systems
+9. Operating Systems: Three Easy Pieces
+
+Computer Networks
+10. Computer Networking: A Top-Down Approach - 8th Edition
+
+Databases
+11. Database Concepts
+12. Database Internals - Alex Petrov
+
+
+PHASE 2: PROFESSIONAL SOFTWARE ENGINEERING
+------------------------------------------
+
+1. Software Engineering - Ian Sommerville
+2. Head First Design Patterns - 2nd Edition
+3. Design Patterns: Elements of Reusable Object-Oriented Software - Gang of Four
+4. Clean Code - Robert C. Martin
+5. Refactoring - 2nd Edition - Martin Fowler
+6. Agile Software Development, Principles, Patterns, and Practices - Robert C. Martin
+7. Clean Architecture - Robert C. Martin
+8. Domain-Driven Design - Eric Evans
+9. Test-Driven Development: By Example - Kent Beck
+10. Working Effectively with Legacy Code - Michael Feathers
+11. Software Engineering at Google
+
+
+PHASE 3: ADVANCED BACKEND ENGINEERING
+-------------------------------------
+
+JavaScript & TypeScript
+1. You Don't Know JS Yet - Kyle Simpson
+2. Programming TypeScript - Boris Cherny
+
+Node.js
+3. Node.js Design Patterns - 3rd Edition
+
+Backend Architecture & API Design
+4. Fundamentals of Software Architecture - 2nd Edition
+5. API Design Patterns - JJ Geewax
+6. Learning GraphQL - Eve Porcello & Alex Banks
+
+Security
+7. API Security in Action - Neil Madden
+8. Web Application Security - Andrew Hoffman
+
+Databases & Performance
+9. SQL Performance Explained - Markus Winand
+10. High Performance MySQL - 4th Edition
+11. Database Internals - Alex Petrov
+
+Caching & Messaging
+12. Redis in Action - Josiah Carlson
+13. Enterprise Integration Patterns - Gregor Hohpe & Bobby Woolf
+
+
+PHASE 4: FRONTEND & MOBILE ENGINEERING
+--------------------------------------
+
+Web Fundamentals
+1. MDN Web Docs - HTML, CSS, JavaScript
+
+React & Frontend
+2. Patterns.dev - Lydia Hallie & Addy Osmani
+3. High Performance Browser Networking - Ilya Grigorik
+4. Inclusive Design Patterns - Heydon Pickering
+
+React & TypeScript
+5. TypeScript Handbook
+6. React Official Documentation
+
+Mobile Development
+7. React Native Official Documentation
+8. Redux Toolkit Documentation
+
+Testing
+9. Testing JavaScript Applications - Lucas da Costa
+
+
+PHASE 5: SOFTWARE ARCHITECTURE & SYSTEM DESIGN
+----------------------------------------------
+
+1. Fundamentals of Software Architecture - 2nd Edition
+2. Software Architecture: The Hard Parts - Neal Ford et al.
+3. Designing Data-Intensive Applications - Martin Kleppmann
+4. System Design Interview - Volume 1 - Alex Xu
+5. System Design Interview - Volume 2 - Alex Xu
+6. Building Microservices - 2nd Edition - Sam Newman
+7. Implementing Domain-Driven Design - Vaughn Vernon
+8. Designing Event-Driven Systems - Ben Stopford
+9. Distributed Systems - Maarten van Steen & Andrew Tanenbaum
+10. The Art of Scalability - 2nd Edition
+
+
+PHASE 6: DEVOPS, CLOUD & SITE RELIABILITY ENGINEERING
+-----------------------------------------------------
+
+Linux & Git
+1. Linux Bible
+2. Pro Git
+3. The Linux Command Line - William Shotts
+4. Vim Book
+
+Containers & Infrastructure
+5. Kubernetes Up & Running - 3rd Edition
+6. Terraform: Up & Running - 3rd Edition
+
+CI/CD & Cloud
+7. Continuous Delivery - Jez Humble & David Farley
+8. AWS Well-Architected Framework
+
+Observability & Reliability
+9. Observability Engineering - Charity Majors et al.
+10. Site Reliability Engineering - Google
+11. The Site Reliability Workbook - Google
+
+
+PHASE 7: SECURITY & ADVANCED ENGINEERING
+----------------------------------------
+
+Cybersecurity
+1. Computer Security: Principles and Practice - 4th Edition
+2. Serious Cryptography - Jean-Philippe Aumasson
+3. The Web Application Hacker's Handbook
+4. Secure by Design - Dan Bergh Johnsson et al.
+5. Threat Modeling - Adam Shostack
+6. Building Secure and Reliable Systems - Google
+
+Performance & Concurrency
+7. Systems Performance - Brendan Gregg
+8. The Art of Multiprocessor Programming - 2nd Edition
+
+Compilers
+9. Crafting Interpreters - Robert Nystrom
+
+
+PHASE 8: SENIOR ENGINEER SKILLS & CAPSTONE
+------------------------------------------
+
+Technical Leadership
+1. The Manager's Path - Camille Fournier
+2. The Staff Engineer's Path - Tanya Reilly
+3. Software Engineering at Google
+
+Engineering Culture & Productivity
+4. Accelerate - Nicole Forsgren, Jez Humble & Gene Kim
+5. Thinking in Systems - Donella Meadows
+
+Requirements & Planning
+6. Software Estimation: Demystifying the Black Art - Steve McConnell
+7. Software Engineering - Ian Sommerville
+
+
+ADDITIONAL ACADEMIC REFERENCES
+------------------------------
+
+1. SWEBOK - Software Engineering Body of Knowledge V4.0
+2. Software Engineering: Standing on the Shoulders of Giants
+
+
+NOTES
+-----
+
+- Some books appear in more than one phase because they cover multiple areas.
+- Repeated books should not be studied from the beginning again. Assign only the relevant chapters or sections to each phase.
+- Some entries are documentation or online references rather than traditional books.
+- Before starting, verify the exact author, edition, and publication details for titles that are not fully specified.
